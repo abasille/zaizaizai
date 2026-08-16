@@ -7,3 +7,5 @@
 - Ajouter les cartes de fidélité dans le portefeuille Apple Wallet
 - Affichage des cartes de fidélité dès l'ouverture de l'application, sans le réseau internet, en cliquant sur le logo ou le nom du commerçant.
 - Application iOS native, compatible avec 90% des appareils iOS (iPhone), installable depuis l'App Store.
+
+![Uploading image.png…]()
